@@ -3,7 +3,6 @@
   "extends": ["config:recommended"],
   "schedule": ["before 9am on Saturday"],
   "dependencyDashboard": false,
-  "prCreation": "approval",
   "branchPrefix": "feat/renovate-",
   "semanticCommitType": "feat",
   "packageRules": [
