@@ -1,4 +1,4 @@
-FROM archlinux:base-20261108.0.623074
+FROM archlinux:base-20261129.0.632636
 LABEL image.authors="dadez@pm.me" \
   image.title="Devtoolbox image" \
   image.description="Image for run daily tools"
@@ -20,7 +20,7 @@ RUN pacman -Syu --noconfirm \
 SHELL [ "/bin/bash", "-o", "pipefail", "-c" ]
 
 # Mise
-ENV MISE_VERSION="v2026.11.8"
+ENV MISE_VERSION="v2026.12.3"
 
 RUN set -uxe \
   && ARCH="$(uname -m | sed 's/x86_64/x64/;s/aarch64/arm64/')" \
