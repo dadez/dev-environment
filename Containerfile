@@ -57,7 +57,7 @@ COPY conf/mise ${HOME}/.config/mise
 COPY conf/tmux ${HOME}/.config/tmux
 COPY conf/zsh ${HOME}/.config/zsh
 COPY entrypoint.sh ${HOME}/entrypoint.sh
-COPY conf/nvim/lua_saved /tmp/lua_saved
+COPY conf/nvim /tmp/nvim_saved
 
 # Install tmux tpm
 RUN git clone https://github.com/tmux-plugins/tpm ${HOME}/.config/tmux/plugins/tpm
